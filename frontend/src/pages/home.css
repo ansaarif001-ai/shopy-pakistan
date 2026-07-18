@@ -1,0 +1,74 @@
+/* frontend/src/pages/Home.css */
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero-banner {
+  display: flex;
+  background-color: #E3F0FF; /* Light blue from Figma */
+  border-radius: 8px;
+  padding: 40px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.hero-text h3 {
+  color: #1C1C1C;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-top: 5px;
+}
+
+.btn-learn {
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-learn:hover {
+  background-color: #0D6EFD;
+  color: white;
+}
+.offers-card {
+  background: white;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  display: flex;
+  padding: 20px;
+}
+
+.countdown {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.time-box {
+  background: #606060;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.time-box span {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+}
+.home-container {
+  overflow-y: visible !important;
+  height: auto !important;
+}
